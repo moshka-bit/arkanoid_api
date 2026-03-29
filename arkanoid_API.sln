@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "arkanoid_API", "arkanoid_API\arkanoid_API.csproj", "{D191F1AF-06B4-4713-A755-A4B5FDDFCCBA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D191F1AF-06B4-4713-A755-A4B5FDDFCCBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D191F1AF-06B4-4713-A755-A4B5FDDFCCBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D191F1AF-06B4-4713-A755-A4B5FDDFCCBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D191F1AF-06B4-4713-A755-A4B5FDDFCCBA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
